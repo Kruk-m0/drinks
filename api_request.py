@@ -26,7 +26,7 @@ def fetch_random_cocktail():
                 break
         instructions = cocktail_info['strInstructions']
         instructions = wrap_text(instructions, 40)  # Wrap text to fit 40 characters per line
-        image_url = cocktail_info['strDrinkThumb']
+        image_url = cocktail_info['strDrinkThumb'] +'/small'
 
         # Download the image
         image_response = requests.get(image_url)
@@ -75,3 +75,4 @@ def wrap_text(text, width):
 
 
 fetch_random_cocktail()
+
